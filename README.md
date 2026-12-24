@@ -10,3 +10,7 @@ repository for submission to 2026 hustdian recruitment
 ```bash
 pnpm install
 ```
+
+## 许可证
+
+自有程序代码及相关材料采用 [LyPL-NA v1](LICENSE.md)，适用范围及单独许可材料见 [NOTICE.md](NOTICE.md)。
